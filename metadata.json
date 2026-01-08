@@ -1,0 +1,8 @@
+{
+  "name": "Vegetable Symphony",
+  "description": "A whimsical musical experience where your produce becomes a philharmonic orchestra using real-time motion tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
